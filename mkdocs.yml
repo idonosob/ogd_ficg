@@ -1,0 +1,92 @@
+site_name: Oficina de Gestión Docente — FICG
+site_description: Procedimientos, alcance operativo y plan de implementación de la Oficina de Gestión Docente, Facultad de Ingeniería y Ciencias Geológicas, UCN.
+site_author: Ítalo Donoso
+
+theme:
+  name: material
+  language: es
+  font: false
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.top
+    - navigation.indexes
+    - navigation.sections
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Cambiar a modo oscuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Cambiar a modo claro
+  icon:
+    repo: fontawesome/brands/github
+
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/mermaid.min.js
+  - javascripts/mermaid-init.js
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - tables
+  - attr_list
+  - md_in_html
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid-ogd
+          format: !!python/name:pymdownx.superfences.fence_div_format
+  - toc:
+      permalink: true
+
+plugins:
+  - search:
+      lang: es
+
+nav:
+  - Inicio: index.md
+  - Procedimientos:
+      - procedimientos/index.md
+      - A · Gestión operativa:
+          - 1 · Atención estudiantil general: procedimientos/01-atencion-estudiantil.md
+          - 2 · Justificación de inasistencias: procedimientos/02-justificacion-inasistencias.md
+          - 3 · Levantamiento de restricciones: procedimientos/03-levantamiento-restricciones.md
+          - 4 · Inscripción y cambios de paralelo: procedimientos/04-inscripcion-cambios-paralelo.md
+          - 5 · Oferta académica (preoferta): procedimientos/05-oferta-academica.md
+      - B · Comunicaciones y vinculación:
+          - 6 · Campus Virtual y anuncios masivos: procedimientos/06-campus-virtual.md
+          - 7 · Difusión y apoyo a actividades: procedimientos/07-difusion-actividades.md
+      - C · Información y reportería:
+          - 8 · Información e indicadores: procedimientos/08-informacion-indicadores.md
+      - D · Seguimiento académico:
+          - 9 · Progresión y asignaturas críticas: procedimientos/09-progresion-asignaturas-criticas.md
+          - 10 · Reclamos contra profesores: procedimientos/10-reclamos-profesores.md
+          - 11 · Cambios curriculares y libros de carrera: procedimientos/11-cambios-curriculares.md
+          - 12 · Encuestas de prácticas y Capstone: procedimientos/12-encuestas-practicas-capstone.md
+      - E · Casos y límites:
+          - 13 · Situaciones fuera de alcance: procedimientos/13-situaciones-fuera-alcance.md
+  - Plan de implementación: plan-implementacion.md

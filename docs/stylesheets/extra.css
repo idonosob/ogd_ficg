@@ -1,0 +1,172 @@
+/* ============================================================
+   Fuente institucional UCN — Myriad Pro
+   ============================================================ */
+@font-face {
+  font-family: "Myriad Pro";
+  src: url("fonts/MyriadPro-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Myriad Pro";
+  src: url("fonts/MyriadPro-LightIt.otf") format("opentype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Myriad Pro";
+  src: url("fonts/MyriadPro-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Myriad Pro";
+  src: url("fonts/MyriadPro-It.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Myriad Pro";
+  src: url("fonts/MyriadPro-Semibold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Myriad Pro";
+  src: url("fonts/MyriadPro-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Myriad Pro";
+  src: url("fonts/MyriadPro-BoldIt.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  --md-text-font: "Myriad Pro";
+}
+
+/* ============================================================
+   Paleta OGD
+   ============================================================ */
+:root {
+  --md-primary-fg-color:        #2e3b78;
+  --md-primary-fg-color--light: #4a5899;
+  --md-primary-fg-color--dark:  #21295c;
+  --md-primary-bg-color:        #ffffff;
+  --md-primary-bg-color--light: #ffffffb3;
+  --md-accent-fg-color:         #0e7c86;
+
+  --ogd-teal:    #0e7c86;
+  --ogd-navy:    #2e3b78;
+  --ogd-orange:  #b45309;
+  --ogd-red:     #b5524b;
+  --area-a:      #0e7c86;
+  --area-b:      #7e5fa4;
+  --area-c:      #2e6faf;
+  --area-d:      #3e8453;
+  --area-e:      #5b6472;
+}
+
+/* ============================================================
+   Chips de área y estado
+   ============================================================ */
+.area, .estado {
+  display: inline-block;
+  padding: 0.15em 0.7em;
+  border-radius: 1em;
+  font-size: 0.72em;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #fff;
+  margin-right: 0.4em;
+  vertical-align: middle;
+}
+.area--a { background: var(--area-a); }
+.area--b { background: var(--area-b); }
+.area--c { background: var(--area-c); }
+.area--d { background: var(--area-d); }
+.area--e { background: var(--area-e); }
+.estado--pendiente { background: var(--ogd-red); }
+.estado--operativo { background: #1b5e20; }
+[data-md-color-scheme="slate"] .estado--operativo { background: #2e7d32; }
+
+/* ============================================================
+   Ficha del procedimiento — admonitions de 4 secciones
+   ============================================================ */
+.md-typeset .admonition.hara,
+.md-typeset details.hara {
+  border-color: var(--ogd-teal);
+}
+.md-typeset .hara > .admonition-title {
+  background-color: rgba(14, 124, 134, 0.12);
+}
+.md-typeset .hara > .admonition-title::before {
+  background-color: var(--ogd-teal);
+  -webkit-mask-image: var(--md-admonition-icon--success);
+          mask-image: var(--md-admonition-icon--success);
+}
+
+.md-typeset .admonition.operara,
+.md-typeset details.operara {
+  border-color: var(--ogd-navy);
+}
+.md-typeset .operara > .admonition-title {
+  background-color: rgba(46, 59, 120, 0.12);
+}
+.md-typeset .operara > .admonition-title::before {
+  background-color: var(--ogd-navy);
+  -webkit-mask-image: var(--md-admonition-icon--info);
+          mask-image: var(--md-admonition-icon--info);
+}
+
+.md-typeset .admonition.nohara,
+.md-typeset details.nohara {
+  border-color: var(--ogd-orange);
+}
+.md-typeset .nohara > .admonition-title {
+  background-color: rgba(180, 83, 9, 0.12);
+}
+.md-typeset .nohara > .admonition-title::before {
+  background-color: var(--ogd-orange);
+  -webkit-mask-image: var(--md-admonition-icon--failure);
+          mask-image: var(--md-admonition-icon--failure);
+}
+
+.md-typeset .admonition.pendiente,
+.md-typeset details.pendiente {
+  border-color: var(--ogd-red);
+}
+.md-typeset .pendiente > .admonition-title {
+  background-color: rgba(181, 82, 75, 0.14);
+}
+.md-typeset .pendiente > .admonition-title::before {
+  background-color: var(--ogd-red);
+  -webkit-mask-image: var(--md-admonition-icon--warning);
+          mask-image: var(--md-admonition-icon--warning);
+}
+
+/* ============================================================
+   Detalles menores
+   ============================================================ */
+.md-typeset h1 {
+  color: var(--md-primary-fg-color--dark);
+  font-weight: 700;
+}
+[data-md-color-scheme="slate"] .md-typeset h1 {
+  color: var(--md-default-fg-color);
+}
+.mermaid-ogd {
+  text-align: center;
+  margin: 1em 0;
+}
