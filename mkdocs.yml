@@ -1,6 +1,9 @@
 site_name: Oficina de Gestión Docente — FICG
 site_description: Procedimientos, alcance operativo y plan de implementación de la Oficina de Gestión Docente, Facultad de Ingeniería y Ciencias Geológicas, UCN.
 site_author: Ítalo Donoso
+site_url: https://idonosob.github.io/ogd_ficg/
+repo_url: https://github.com/idonosob/ogd_ficg
+repo_name: idonosob/ogd_ficg
 
 theme:
   name: material
